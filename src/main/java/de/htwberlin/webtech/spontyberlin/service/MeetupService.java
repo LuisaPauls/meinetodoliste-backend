@@ -1,8 +1,8 @@
-package service;
+package de.htwberlin.webtech.spontyberlin.service;
 
 import de.htwberlin.webtech.spontyberlin.model.Meetup;
 import org.springframework.stereotype.Service;
-import repository.MeetupRepository;
+import de.htwberlin.webtech.spontyberlin.repository.MeetupRepository;
 
 
 @Service
@@ -10,7 +10,7 @@ public class MeetupService {
 
     private final MeetupRepository meetupRepository;
 
-    public MeetupRepository(MeetupRepository meetupRepository) {
+    public MeetupService(MeetupRepository meetupRepository) {
         this.meetupRepository = meetupRepository;
     }
 
