@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 import de.htwberlin.webtech.spontyberlin.service.MeetupService;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
-
+import java.util.List;
 
 @CrossOrigin(origins = {"http://localhost:5173", "https://spontyberlin-fronted.onrender.com"})
 @RestController
@@ -15,6 +15,8 @@ public class MeetupController {
 
     private final MeetupService meetupService;
 
+    @GetMapping("/meetup")
+    public List<Meetup> getMeetups() { return meetupService.getAllMeetups(); }
 
     public MeetupController(MeetupService meetupService) {
         this.meetupService = meetupService;
