@@ -1,6 +1,15 @@
 package de.htwberlin.webtech.spontyberlin.model;
+import jakarta.persistence.*;
 
+
+
+@Entity
 public class Meetup {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
     private String title;
     private String location;
     private String category;
@@ -16,6 +25,15 @@ public class Meetup {
         this.time = time;
         this.maxParticipants = maxParticipants;
     }
+
+    public Meetup() {}
+
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) { return id;}
 
     public String getTitle() {
         return title;
