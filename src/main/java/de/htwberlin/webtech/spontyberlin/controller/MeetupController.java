@@ -15,11 +15,6 @@ public class MeetupController {
 
     private final MeetupService meetupService;
 
-    @GetMapping("/meetup")
-    public Meetup getMeetup() {
-
-        return new Meetup("Coffee Meetup", "Alexanderplatz", "Coffee", "15.10.2026", "15:00", 5);
-    }
 
     public MeetupController(MeetupService meetupService) {
         this.meetupService = meetupService;
